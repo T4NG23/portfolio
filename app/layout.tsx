@@ -7,8 +7,8 @@ import { ThemeProvider } from "@/components/theme-provider"
 const font = Space_Grotesk({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "👨‍💻 William Hudson Tang | Phenomitor - AI Interview Monitoring",
-  description: "Computer Science student at Lehigh University. Creator of Phenomitor, an AI-powered interview monitoring system using computer vision and Google Gemini API. Experience in full-stack development, machine learning, and computer vision.",
+  title: "William Hudson Tang",
+  description: "Computer Science student at Lehigh University.",
 };
 
 export default function RootLayout({
