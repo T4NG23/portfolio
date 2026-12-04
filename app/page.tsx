@@ -13,6 +13,30 @@ import { Link as ScrollLink, Element } from "react-scroll";
 
 const projects = [
   {
+    title: "ERA | Enterprise Research Assistant",
+    description: "Built at Oracle - A privacy-focused AI research assistant (Scholar Flow) that turns an author's own research materials, manuscripts, and notes into a reviewable paper package: a structured draft, LaTeX source, an optional compiled PDF, figure and table placement suggestions, and a rule-by-rule venue checklist. Engineered a model-agnostic pipeline that extracts, chunks, and ranks relevant research evidence before passing traceable context to locally hosted Ollama models, so author data stays on-device by default (with an opt-in OCI Generative AI provider for cloud testing). Implemented schema-validated outputs, source traceability, HMAC-signed venue contracts, and document-aware processing for reliable analysis of existing research. Added automated manuscript formatting that reflows and restyles a paper to match a target publication venue's submission guidelines, compiled through a sandboxed, loopback-only LaTeX compiler.",
+    date: "05/2026 - 08/2026",
+    image: "/images/ERA.svg",
+    github: "https://github.com/T4NG23/ERA-Enterprise-Research-Assistant",
+    skills: ["Next.js", "TypeScript", "Node.js", "Ollama", "RAG", "LaTeX", "OCI Generative AI", "Local LLMs"],
+  },
+  {
+    title: "O-Resolve",
+    description: "Built at Oracle - A troubleshooting triage and reporting copilot for Technical Account Managers, adopted by Oracle's CSS Transition Management organization. O-Resolve turns structured intake and diagnostic notes into triage plans, clarifying questions, evidence summaries, escalation handoffs, customer updates, and weekly reports. Includes Excel BOM validation for OCI provisioning readiness, multicloud onboarding checklists, and a redaction helper that masks emails, URLs, IPs, IDs, and token-shaped text before anything is shared. Runs entirely locally: a FastAPI backend drives a local Ollama model, and the Oracle JET frontend falls back to deterministic templates when no model is available, so no API key, cloud account, or customer data upload is required.",
+    date: "05/2026 - 08/2026",
+    image: "/images/Oracle Logo.png",
+    github: "https://github.com/T4NG23/O-Resolve",
+    skills: ["Oracle JET", "JavaScript", "Python", "FastAPI", "Ollama", "OCI", "Local LLMs"],
+  },
+  {
+    title: "RescueNet Mask2Former",
+    description: "Bina Lab Research - A high-performance Mask2Former (Swin-Large) semantic segmentation pipeline for post-disaster damage assessment on the RescueNet UAV dataset, identifying granular classes such as Building-Total-Destruction, Road-Blocked, and Flood Water. Reached 71.91% mIoU with a 'Highest Ceiling' strategy: 1024x1024 high-resolution training to preserve debris and roof-damage textures, Smart Copy-Paste augmentation that synthesizes thousands of rare 'Blocked Road' samples, and a reweighted loss (4.0x for blocked roads, 3.0x for building damage) to fix class imbalance. Engineered training-aligned sliding-window inference for 3000x4000px imagery, replacing distorted 'squashed' predictions with sharp, pixel-accurate segmentation maps. Fully reproducible in Docker.",
+    date: "01/2026",
+    image: "/images/RescueNet.webp",
+    github: "https://github.com/T4NG23/RescueNet-Mask2Former",
+    skills: ["Python", "PyTorch", "Mask2Former", "Hugging Face Transformers", "Computer Vision", "Docker"],
+  },
+  {
     title: "Phenomitor",
     description: "Computer Vision Interviewee Detection - An AI-powered interview monitoring system that detects cheating behaviors during remote interviews using real-time computer vision and Google Gemini AI analysis. Phenomitor monitors webcam streams, detects suspicious eye movements (reading scripts, looking at notes), identifies physical cheating indicators (devices, notes, other people), and captures audio transcripts for comprehensive behavioral analysis. Features a 3-strike warning system before alerting the interviewer, with timestamped evidence and detailed behavioral analysis. Supports multiple analysis modes (Demo/Normal/Conservative) optimized for free-tier API constraints. Built with Next.js 15, React 19, TypeScript, Tailwind CSS, TensorFlow.js with MediaPipe for real-time face and pose detection, Web Speech API for transcription, and Google Gemini 2.5 Flash API for intelligent behavioral analysis.",
     date: "12/2025",
@@ -63,6 +87,34 @@ const projects = [
 
 const experience = [
   {
+    title: "SWE/AI Engineer",
+    description: "Merck (Lehigh CSB Capstone)",
+    date: "01/2026 - 12/2026",
+    image: "/images/Merck Logo.svg",
+    skills: ["Next.js", "React", "TypeScript", "MUI", "R Shiny", "GitHub Copilot", "Jest", "Puppeteer", "YAML"],
+    details: [
+      "Modernizing Merck's legacy R Shiny applications into faster, maintainable Next.js apps on a five-person team, working directly inside Merck's VM and credential environment with a Merck software engineer as sponsor",
+      "Spring 2026: prototyped an AI pipeline to convert any R Shiny app to Next.js, then pivoted to AI-assisted, screen-by-screen conversion after hitting context loss on large files and Shiny's stateful reactive model",
+      "Fall 2026: rebuilt Merck's Rubicon Stability report-generation app in Next.js on live Merck API data - a five-step workflow from product and batch selection, chart settings, and chart preview to data table selection and a schema-validated YAML report editor",
+      "Added English/Japanese localization, editable chart titles and axis labels, one-click copy-chart-as-PNG, and per-lot slope and trendline details for shelf-life analysis",
+      "Sped up loading with caching, prefetching, and lazy YAML import; split the code into focused, tested modules with Jest and Puppeteer"
+    ]
+  },
+  {
+    title: "TAM Software Intern",
+    description: "Oracle",
+    date: "05/2026 - 08/2026",
+    image: "/images/Oracle Logo.png",
+    skills: ["Oracle JET", "Python", "Oracle SQL", "Oracle Autonomous Database", "OCI", "FastAPI", "Ollama"],
+    details: [
+      "Engineered O-Resolve, a full-stack Oracle JET platform for OCI provisioning readiness, adopted by Oracle's CSS Transition Management organization",
+      "Built deterministic Python and Oracle SQL pipelines to parse Excel BOMs, normalize resource specifications, and reconcile expected configurations against OCI Resource Analytics inventory",
+      "Developed CSS360, an Oracle JET and Oracle Autonomous Database application that consolidates customer lifecycle, support, commercial, security, and operational signals",
+      "Implemented explainable customer-health scoring and intervention workflows that generate category scores, risk drivers, prioritized recommendations, and append-only audit trails for TAMs",
+      "Built ERA (Enterprise Research Assistant), a privacy-first AI research assistant running on local Ollama models"
+    ]
+  },
+  {
     title: "Accounting and Database Intern",
     description: "City of Norwalk Comptroller's Office",
     date: "06/2025 - 08/2025",
@@ -108,10 +160,11 @@ const researchExperience = [
     image: "/images/Bina Labs Logo.jpg",
     skills: ["Python", "Deep Learning", "Computer Vision", "Detectron2", "PyTorch", "Machine Learning"],
     details: [
-      "Co-authored an IEEE paper accepted for IGARSS 2025 on UAV-based hurricane damage detection using deep learning",
+      "Leading a 10-person team developing AI-based flood, hurricane, and wildfire damage assessment tools for Arch Insurance, Moody's, and United Healthcare, achieving 74.67% accuracy and outperforming standard benchmarks by 30%",
+      "Co-authored research papers for IGARSS 2025 and 2026, training computer vision models on 100,000+ satellite images using cloud computing and Docker",
+      "Boosted major building-damage detection by 10% through custom image processing that corrected errors in 4K satellite photos and improved training balance",
       "Designed ML pipelines processing 40,000+ UAV frames using Detectron2, DVIS++, and TMaNNet, improving segmentation accuracy over baseline CNNs",
-      "Implemented large-scale data augmentation and hyperparameter tuning to enhance model precision and runtime efficiency",
-      "Leading development of a next-generation multimodal AI system for ARCH Insurance, scaling cross-disaster building assessment models to achieve 30% faster claim damage classification and higher granularity in severity detection"
+      "Built a Mask2Former Swin-Large segmentation pipeline for the RescueNet dataset reaching 71.91% mIoU with copy-paste augmentation and class-reweighted loss"
     ]
   },
 ];
@@ -340,8 +393,9 @@ export default function Home() {
             <h2 className="text-xl pt-10 font-semibold">About Me</h2>
             <div className="border rounded-2xl p-4 bg-white dark:bg-card my-4">
               <p className="text-muted-foreground text-sm leading-relaxed">
-                I&apos;m a Junior at Lehigh University studying under the interdisciplinary Computer Science and Business Honors Program. 
-                I&apos;m also a research lead at Bina Labs, where I work on cutting-edge computer vision and machine learning projects. 
+                I&apos;m a Senior at Lehigh University studying under the interdisciplinary Computer Science and Business Honors Program, graduating in May 2027.
+                This past summer I was a TAM Software Intern at Oracle, and throughout 2026 I modernized Merck&apos;s legacy applications with AI as a SWE/AI Engineer for my capstone.
+                I&apos;m also a research lead at Bina Labs, where I work on cutting-edge computer vision and machine learning projects.
                 A fun fact about me: I&apos;ve been playing the cello for over 10 years!
               </p>
             </div>
