@@ -127,7 +127,7 @@ const experience = [
     ]
   },
   {
-    title: "Full Stack UI/UX Developer Intern",
+    title: "Full Stack AI Developer Intern",
     description: "RevSend (El Segundo, California - Remote)",
     date: "01/2025 - 05/2025",
     image: "/images/Revsend Logo.png",
